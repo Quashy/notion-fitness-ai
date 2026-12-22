@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-label="这周练得怎么样？ 同样练了 3 天，卧推比上周多了 3 次。">
+<rect width="960" height="326" rx="25" fill="#f1f4ec"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<text x="37" y="66" font-size="20" fill="#40634d" font-weight="bold">03　/　周报</text>
+<rect x="427" y="26" width="500" height="64" rx="25" fill="#164c3a"/>
+<text x="677" y="66" font-size="23" fill="#fff" text-anchor="middle">这周练得怎么样？</text>
+<circle cx="62" cy="147" r="26" fill="#ffbd72"/>
+<path d="M46 147h32m-27-8v16m22-16v16" stroke="#17392c" stroke-width="4" stroke-linecap="round"/>
+<rect x="105" y="116" width="814" height="180" rx="19" fill="#fff"/>
+<text x="135" y="163" font-size="26" font-weight="bold" fill="#163b2a">同样练了 3 天，卧推比上周多了 3 次。</text>
+<text x="135" y="211" font-size="22" fill="#4b6457">本周 118 分钟　　胸 4 组　肩 3 组　背 6 组　腿 4 组</text>
+<path d="M135 233H887" stroke="#e2e8dd"/>
+<text x="135" y="272" font-size="22" font-weight="bold" fill="#92521d">下周验证　卧推前两组不变，第三组能否做到 10 次？</text>
+</g></svg>

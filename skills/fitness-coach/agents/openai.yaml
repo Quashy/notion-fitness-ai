@@ -1,0 +1,4 @@
+interface:
+  display_name: "训练复盘与目标跟踪"
+  short_description: "把最近一次训练和历史表现放在一起，给出下一次可验证的建议"
+  default_prompt: "用 $fitness-coach 复盘我最近一次训练，比较上次建议，给出一个下次可以尝试的调整。"

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="用 36 场虚构训练，试试在图表和复盘之间找出下一次训练目标。">
+<title>训练观察室 · Notion Fitness AI</title>
+<link rel="stylesheet" href="style.css">
+<script src="demo-data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<header><a class="brand" href="https://github.com/Quashy/notion-fitness-ai">◩　NOTION FITNESS AI</a><a class="setup" href="https://github.com/Quashy/notion-fitness-ai/blob/main/docs/AI_SETUP.md">搭建我的看板 ↗</a></header>
+<div class="top"><div><h1>训练观察室</h1><p>2025 年秋季　/　36 场虚构训练 · 交互演示</p></div>
+<div class="seg" id="period" aria-label="月份"></div></div>
+<div class="grid">
+<section><h2>训练节奏</h2><div id="stats"></div><div id="days"></div><small>按日统计，空白日没有训练记录</small></section>
+<section><h2>部位分配</h2><div class="parts"><div id="ring"></div><div id="legend"></div></div></section>
+</div>
+<section id="trend"><div class="row"><h2>动作趋势</h2><div id="lifts" class="seg" aria-label="选择动作"></div></div>
+<div class="row"><strong id="summary"></strong><div id="metrics" class="seg" aria-label="选择指标"></div></div>
+<div id="chart"></div><p id="detail" aria-live="polite"></p></section>
+<div class="bottom">
+<section id="goal"><small>本期目标　/　11 月</small><h2>卧推 50 kg</h2><div class="big">38 <small>/ 39 次</small></div><progress value="38" max="39" aria-label="卧推目标完成度"></progress><p>目标为四组 10、10、10、9 次。动作质量优先，少一次也能留下有用的对照。</p></section>
+<section id="review"><div class="row"><h2>AI 训练复盘</h2><div id="types" class="seg" aria-label="复盘类型"></div></div>
+<div id="notes"></div></section>
+</div>
+<section><h2>训练日志</h2><div id="logs"></div></section>
+<footer>仅供体验 · 切换月份影响上方统计与日志，复盘展示 11 月示例。<a href="https://github.com/Quashy/notion-fitness-ai">查看源码 ↗</a></footer>
+</main></body></html>

@@ -1,0 +1,17 @@
+node_modules/
+.env*
+!.env.example
+.private/
+local/
+*.log
+*.zip
+*.pem
+*.sqlite*
+*.csv
+*.json
+!template/*.json
+!examples/training-data.json
+!examples/reviews.json
+!package.json
+.DS_Store
+Thumbs.db

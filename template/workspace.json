@@ -1,0 +1,202 @@
+{
+  "databases": {
+    "sessions": {
+      "title": "训练场次",
+      "schema": "CREATE TABLE (\"训练\" TITLE, \"日期\" DATE, \"分钟\" NUMBER, \"正式组\" NUMBER, \"类型\" SELECT('力量':blue, '混合':green, '有氧':orange), \"来源记录 ID\" RICH_TEXT, \"逐组记录\" RICH_TEXT, \"手动校时\" CHECKBOX)"
+    },
+    "actions": {
+      "title": "动作表现",
+      "schema": "CREATE TABLE (\"动作\" TITLE, \"日期\" DATE, \"部位\" SELECT('胸':green,'背':blue,'肩':orange,'腿':purple,'其他':gray), \"逐组表现\" RICH_TEXT, \"正式组\" NUMBER, \"总次数\" NUMBER, \"最高重量 kg\" NUMBER, \"容量 kg·次\" NUMBER, \"最佳单组\" NUMBER, \"来源记录 ID\" RICH_TEXT, \"训练场次\" RELATION('{sessions}'))"
+    },
+    "reviews": {
+      "title": "AI 训练复盘",
+      "schema": "CREATE TABLE (\"复盘\" TITLE, \"日期\" DATE, \"复盘类型\" SELECT('单次':blue,'周报':green,'月报':purple), \"下次建议\" RICH_TEXT, \"感受\" RICH_TEXT, \"日记摘要\" RICH_TEXT, \"来源记录 ID\" RICH_TEXT, \"关联场次\" RELATION('{sessions}', DUAL '单次复盘'))"
+    },
+    "goals": {
+      "title": "训练目标与纪录",
+      "schema": "CREATE TABLE (\"里程碑\" TITLE, \"动作\" RICH_TEXT, \"状态\" SELECT('进行中':green, '待挑战':yellow, '已完成':gray), \"说明\" RICH_TEXT, \"达成日期\" DATE, \"依据\" RELATION('{sessions}'))"
+    }
+  },
+  "views": {
+    "rhythm": [
+      {
+        "db": "sessions",
+        "name": "训练时长",
+        "type": "chart",
+        "configure": "FILTER \"正式组\" > 0; GROUP BY \"日期\"; CHART column AGGREGATE sum ON \"分钟\" COLOR green HEIGHT small SORT x_ascending CAPTION \"每天训练分钟数 · 含力量正式组\""
+      },
+      {
+        "db": "sessions",
+        "name": "出勤",
+        "type": "list",
+        "configure": "SHOW \"训练\", \"日期\", \"分钟\"; SORT BY \"日期\" DESC"
+      }
+    ],
+    "parts": [
+      {
+        "db": "actions",
+        "name": "部位分配",
+        "type": "chart",
+        "configure": "GROUP BY \"部位\"; CHART donut AGGREGATE sum ON \"正式组\" COLOR colorful HEIGHT small CAPTION \"各部位正式组 · 每组仅归入一个部位\""
+      },
+      {
+        "db": "actions",
+        "name": "各部位明细",
+        "type": "table",
+        "configure": "GROUP BY \"部位\"; SHOW \"动作\", \"日期\", \"正式组\"; SORT BY \"日期\" DESC"
+      }
+    ],
+    "press": [
+      {
+        "db": "actions",
+        "name": "最高重量",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"杠铃卧推\"; GROUP BY \"日期\"; CHART line AGGREGATE max ON \"最高重量 kg\" COLOR green HEIGHT small SORT x_ascending CAPTION \"杠铃卧推 · 最高重量 kg\""
+      },
+      {
+        "db": "actions",
+        "name": "总次数",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"杠铃卧推\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"总次数\" COLOR blue HEIGHT small SORT x_ascending CAPTION \"杠铃卧推 · 总次数\""
+      },
+      {
+        "db": "actions",
+        "name": "容量",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"杠铃卧推\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"容量 kg·次\" COLOR orange HEIGHT small SORT x_ascending CAPTION \"杠铃卧推 · 容量 kg·次\""
+      },
+      {
+        "db": "actions",
+        "name": "逐组",
+        "type": "table",
+        "configure": "FILTER \"动作\" = \"杠铃卧推\"; SHOW \"动作\", \"日期\", \"逐组表现\", \"正式组\"; SORT BY \"日期\" DESC"
+      }
+    ],
+    "pull": [
+      {
+        "db": "actions",
+        "name": "总次数",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"引体向上\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"总次数\" COLOR blue HEIGHT small SORT x_ascending CAPTION \"引体向上 · 总次数\""
+      },
+      {
+        "db": "actions",
+        "name": "单组最佳",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"引体向上\"; GROUP BY \"日期\"; CHART line AGGREGATE max ON \"最佳单组\" COLOR purple HEIGHT small SORT x_ascending CAPTION \"引体向上 · 最佳单组\""
+      },
+      {
+        "db": "actions",
+        "name": "逐组",
+        "type": "table",
+        "configure": "FILTER \"动作\" = \"引体向上\"; SHOW \"动作\", \"日期\", \"逐组表现\", \"正式组\"; SORT BY \"日期\" DESC"
+      }
+    ],
+    "raise": [
+      {
+        "db": "actions",
+        "name": "最高重量",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"侧平举\"; GROUP BY \"日期\"; CHART line AGGREGATE max ON \"最高重量 kg\" COLOR green HEIGHT small SORT x_ascending CAPTION \"侧平举 · 最高重量 kg\""
+      },
+      {
+        "db": "actions",
+        "name": "总次数",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"侧平举\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"总次数\" COLOR blue HEIGHT small SORT x_ascending CAPTION \"侧平举 · 总次数\""
+      },
+      {
+        "db": "actions",
+        "name": "容量",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"侧平举\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"容量 kg·次\" COLOR orange HEIGHT small SORT x_ascending CAPTION \"侧平举 · 容量 kg·次\""
+      },
+      {
+        "db": "actions",
+        "name": "逐组",
+        "type": "table",
+        "configure": "FILTER \"动作\" = \"侧平举\"; SHOW \"动作\", \"日期\", \"逐组表现\", \"正式组\"; SORT BY \"日期\" DESC"
+      }
+    ],
+    "squat": [
+      {
+        "db": "actions",
+        "name": "最高重量",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"深蹲\"; GROUP BY \"日期\"; CHART line AGGREGATE max ON \"最高重量 kg\" COLOR green HEIGHT small SORT x_ascending CAPTION \"深蹲 · 最高重量 kg\""
+      },
+      {
+        "db": "actions",
+        "name": "总次数",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"深蹲\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"总次数\" COLOR blue HEIGHT small SORT x_ascending CAPTION \"深蹲 · 总次数\""
+      },
+      {
+        "db": "actions",
+        "name": "容量",
+        "type": "chart",
+        "configure": "FILTER \"动作\" = \"深蹲\"; GROUP BY \"日期\"; CHART line AGGREGATE sum ON \"容量 kg·次\" COLOR orange HEIGHT small SORT x_ascending CAPTION \"深蹲 · 容量 kg·次\""
+      },
+      {
+        "db": "actions",
+        "name": "逐组",
+        "type": "table",
+        "configure": "FILTER \"动作\" = \"深蹲\"; SHOW \"动作\", \"日期\", \"逐组表现\", \"正式组\"; SORT BY \"日期\" DESC"
+      }
+    ],
+    "goals": [
+      {
+        "db": "goals",
+        "name": "进行中",
+        "type": "list",
+        "configure": "FILTER \"状态\" = \"进行中\"; SHOW \"里程碑\""
+      },
+      {
+        "db": "goals",
+        "name": "待挑战",
+        "type": "list",
+        "configure": "FILTER \"状态\" = \"待挑战\"; SHOW \"里程碑\""
+      },
+      {
+        "db": "goals",
+        "name": "已完成",
+        "type": "list",
+        "configure": "FILTER \"状态\" = \"已完成\"; SHOW \"里程碑\""
+      }
+    ],
+    "reviews": [
+      {
+        "db": "reviews",
+        "name": "单次",
+        "type": "table",
+        "configure": "FILTER \"复盘类型\" = \"单次\"; SHOW \"复盘\", \"下次建议\"; WIDTH \"复盘\" 288, \"下次建议\" 420; SORT BY \"日期\" DESC"
+      },
+      {
+        "db": "reviews",
+        "name": "周报",
+        "type": "table",
+        "configure": "FILTER \"复盘类型\" = \"周报\"; SHOW \"复盘\", \"下次建议\"; WIDTH \"复盘\" 288, \"下次建议\" 420; SORT BY \"日期\" DESC"
+      },
+      {
+        "db": "reviews",
+        "name": "月报",
+        "type": "table",
+        "configure": "FILTER \"复盘类型\" = \"月报\"; SHOW \"复盘\", \"下次建议\"; WIDTH \"复盘\" 288, \"下次建议\" 420; SORT BY \"日期\" DESC"
+      }
+    ],
+    "log": [
+      {
+        "db": "sessions",
+        "name": "训练日志",
+        "type": "table",
+        "configure": "SHOW \"训练\", \"日期\", \"分钟\", \"正式组\", \"逐组记录\"; WIDTH \"训练\" 190, \"逐组记录\" 400; SORT BY \"日期\" DESC"
+      },
+      {
+        "db": "sessions",
+        "name": "日历",
+        "type": "calendar",
+        "configure": "CALENDAR BY \"日期\""
+      }
+    ]
+  }
+}

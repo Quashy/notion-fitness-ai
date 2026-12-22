@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-label="今天赶时间少做一组，算退步吗？ 前三组从 21 次到 23 次，多做了 2 次。">
+<rect width="960" height="326" rx="25" fill="#f1f4ec"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+<text x="37" y="66" font-size="20" fill="#40634d" font-weight="bold">02　/　引体</text>
+<rect x="427" y="26" width="500" height="64" rx="25" fill="#164c3a"/>
+<text x="677" y="66" font-size="23" fill="#fff" text-anchor="middle">今天赶时间少做一组，算退步吗？</text>
+<circle cx="62" cy="147" r="26" fill="#ffbd72"/>
+<path d="M46 147h32m-27-8v16m22-16v16" stroke="#17392c" stroke-width="4" stroke-linecap="round"/>
+<rect x="105" y="116" width="814" height="180" rx="19" fill="#fff"/>
+<text x="135" y="163" font-size="26" font-weight="bold" fill="#163b2a">前三组从 21 次到 23 次，多做了 2 次。</text>
+<text x="135" y="211" font-size="22" fill="#4b6457">上回 7 · 7 · 7 · 5　　这回 8 · 8 · 7　　第四组没做</text>
+<path d="M135 233H887" stroke="#e2e8dd"/>
+<text x="135" y="272" font-size="22" font-weight="bold" fill="#92521d">下一次　先重复前三组，有时间再单看第四组。</text>
+</g></svg>
