@@ -1,14 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-label="今天赶时间少做一组，算退步吗？ 前三组从 21 次到 23 次，多做了 2 次。">
-<rect width="960" height="326" rx="25" fill="#f1f4ec"/>
-<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
-<text x="37" y="66" font-size="20" fill="#40634d" font-weight="bold">02　/　引体</text>
-<rect x="427" y="26" width="500" height="64" rx="25" fill="#164c3a"/>
-<text x="677" y="66" font-size="23" fill="#fff" text-anchor="middle">今天赶时间少做一组，算退步吗？</text>
-<circle cx="62" cy="147" r="26" fill="#ffbd72"/>
-<path d="M46 147h32m-27-8v16m22-16v16" stroke="#17392c" stroke-width="4" stroke-linecap="round"/>
-<rect x="105" y="116" width="814" height="180" rx="19" fill="#fff"/>
-<text x="135" y="163" font-size="26" font-weight="bold" fill="#163b2a">前三组从 21 次到 23 次，多做了 2 次。</text>
-<text x="135" y="211" font-size="22" fill="#4b6457">上回 7 · 7 · 7 · 5　　这回 8 · 8 · 7　　第四组没做</text>
-<path d="M135 233H887" stroke="#e2e8dd"/>
-<text x="135" y="272" font-size="22" font-weight="bold" fill="#92521d">下一次　先重复前三组，有时间再单看第四组。</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-labelledby="title">
+<title id="title">当晚复盘 · 对照同重量前四组和容量，确定下一次验证标准</title>
+<rect x="0" y="0" width="800" height="560" rx="24" fill="#f4f6f1" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="800" height="134" rx="22" fill="#113e34" />
+<rect x="0" y="104" width="800" height="30" rx="0" fill="#113e34" />
+<g transform="translate(47 38)"><path d="M-16 0h32M-11-9v18M11-9v18M-17-4v8M17-4v8" stroke="#ffbb72" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="80" y="45" fill="#d7e9d9" font-size="22" font-weight="600" text-anchor="start">单次复盘   /   杠铃卧推</text>
+<text x="763" y="45" fill="#d7e9d9" font-size="21" font-weight="600" text-anchor="end">11/24   23:00</text>
+<text x="30" y="103" fill="#ffffff" font-size="32" font-weight="700" text-anchor="start">四组完成 38 次，超过试行目标 2 次</text>
+<text x="38" y="179" fill="#50685d" font-size="20" font-weight="600" text-anchor="start">50 kg</text>
+<text x="300" y="179" fill="#50685d" font-size="20" font-weight="600" text-anchor="middle">11/17</text>
+<text x="483" y="179" fill="#50685d" font-size="20" font-weight="600" text-anchor="middle">11/24</text>
+<text x="743" y="179" fill="#50685d" font-size="20" font-weight="600" text-anchor="end">变化</text>
+<path d="M34 196H764" stroke="#d7e3d9" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="38" y="230" fill="#50685d" font-size="23" font-weight="600" text-anchor="start">前两组</text>
+<text x="300" y="230" fill="#153d33" font-size="23" font-weight="500" text-anchor="middle">19 次</text>
+<text x="483" y="230" fill="#153d33" font-size="23" font-weight="700" text-anchor="middle">20 次</text>
+<text x="743" y="230" fill="#166747" font-size="24" font-weight="700" text-anchor="end">+1 次</text>
+<path d="M34 246H764" stroke="#d7e3d9" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="38" y="280" fill="#50685d" font-size="23" font-weight="600" text-anchor="start">后两组</text>
+<text x="300" y="280" fill="#153d33" font-size="23" font-weight="500" text-anchor="middle">16 次</text>
+<text x="483" y="280" fill="#153d33" font-size="23" font-weight="700" text-anchor="middle">18 次</text>
+<text x="743" y="280" fill="#166747" font-size="24" font-weight="700" text-anchor="end">+2 次</text>
+<path d="M34 296H764" stroke="#d7e3d9" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="38" y="330" fill="#50685d" font-size="23" font-weight="600" text-anchor="start">合计</text>
+<text x="300" y="330" fill="#153d33" font-size="23" font-weight="500" text-anchor="middle">35 次</text>
+<text x="483" y="330" fill="#153d33" font-size="23" font-weight="700" text-anchor="middle">38 次</text>
+<text x="743" y="330" fill="#166747" font-size="24" font-weight="700" text-anchor="end">+3 次</text>
+<path d="M34 346H764" stroke="#d7e3d9" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="38" y="380" fill="#50685d" font-size="23" font-weight="600" text-anchor="start">容量</text>
+<text x="300" y="380" fill="#153d33" font-size="23" font-weight="500" text-anchor="middle">1750 kg·次</text>
+<text x="483" y="380" fill="#153d33" font-size="23" font-weight="700" text-anchor="middle">1900 kg·次</text>
+<text x="743" y="380" fill="#166747" font-size="24" font-weight="700" text-anchor="end">+150 kg·次</text>
+<rect x="26" y="410" width="748" height="124" rx="17" fill="#e1f1e5" />
+<text x="49" y="454" fill="#153d33" font-size="26" font-weight="700" text-anchor="start">下次试 50 kg × 10、10、10、9，共 39 次</text>
+<text x="49" y="499" fill="#166747" font-size="23" font-weight="500" text-anchor="start">第三组动作开始变形就收组，不用补第五组。</text>
+</g>
+</svg>

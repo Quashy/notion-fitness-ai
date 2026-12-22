@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306" role="img" aria-labelledby="title">
+<title id="title">从 35 次到目标 36 次，实际完成 38 次。39 次仍在等待下一次验证。</title>
+<rect x="0" y="0" width="800" height="306" rx="24" fill="#f3f6ef" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="31" y="48" fill="#166747" font-size="24" font-weight="700" text-anchor="start">卧推 50 kg    /    每次只验证一个变化</text>
+<rect x="22" y="78" width="172" height="158" rx="16" fill="#ffffff" />
+<text x="108" y="116" fill="#50685d" font-size="20" font-weight="600" text-anchor="middle">11/17  实际</text>
+<text x="108" y="173" fill="#153d33" font-size="34" font-weight="700" text-anchor="middle">35 次</text>
+<text x="108" y="211" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">第三组 8 次</text>
+<path d="M199 151l7 7-7 7" stroke="#50685d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="215" y="78" width="172" height="158" rx="16" fill="#ffeed2" />
+<text x="301" y="116" fill="#50685d" font-size="20" font-weight="600" text-anchor="middle">11/24  目标</text>
+<text x="301" y="173" fill="#153d33" font-size="34" font-weight="700" text-anchor="middle">36 次</text>
+<text x="301" y="211" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">试第 9 次</text>
+<path d="M392 151l7 7-7 7" stroke="#50685d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="408" y="78" width="172" height="158" rx="16" fill="#166747" />
+<text x="494" y="116" fill="#e1f1e5" font-size="20" font-weight="600" text-anchor="middle">11/24  实际</text>
+<text x="494" y="173" fill="#ffffff" font-size="34" font-weight="700" text-anchor="middle">38 次</text>
+<text x="494" y="211" fill="#ffffff" font-size="21" font-weight="500" text-anchor="middle">第 9 次完成</text>
+<path d="M585 151l7 7-7 7" stroke="#50685d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="601" y="78" width="172" height="158" rx="16" fill="#ffeed2" />
+<text x="687" y="116" fill="#50685d" font-size="20" font-weight="600" text-anchor="middle">下次再试</text>
+<text x="687" y="173" fill="#153d33" font-size="34" font-weight="700" text-anchor="middle">39 次</text>
+<text x="687" y="211" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">试第 10 次</text>
+<path d="M687 251v15q0 12-12 12H510q-12 0-12-12v-14l-8 8m8-8 8 8" stroke="#166747" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="31" y="279" fill="#166747" font-size="22" font-weight="600" text-anchor="start">再练一次，核对结果，更新建议。</text>
+</g>
+</svg>

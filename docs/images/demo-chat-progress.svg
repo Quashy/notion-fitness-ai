@@ -1,14 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-label="一个月都在推 50 kg，我卡住了吗？ 四组从 29 次到 38 次，后三组多了 7 次。">
-<rect width="960" height="326" rx="25" fill="#f1f4ec"/>
-<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
-<text x="37" y="66" font-size="20" fill="#40634d" font-weight="bold">01　/　卧推</text>
-<rect x="427" y="26" width="500" height="64" rx="25" fill="#164c3a"/>
-<text x="677" y="66" font-size="23" fill="#fff" text-anchor="middle">一个月都在推 50 kg，我卡住了吗？</text>
-<circle cx="62" cy="147" r="26" fill="#ffbd72"/>
-<path d="M46 147h32m-27-8v16m22-16v16" stroke="#17392c" stroke-width="4" stroke-linecap="round"/>
-<rect x="105" y="116" width="814" height="180" rx="19" fill="#fff"/>
-<text x="135" y="163" font-size="26" font-weight="bold" fill="#163b2a">四组从 29 次到 38 次，后三组多了 7 次。</text>
-<text x="135" y="211" font-size="22" fill="#4b6457">11/03　8 · 8 · 7 · 6　　　 11/24　10 · 10 · 9 · 9</text>
-<path d="M135 233H887" stroke="#e2e8dd"/>
-<text x="135" y="272" font-size="22" font-weight="bold" fill="#92521d">下一次　保持 50 kg，先试第三组多做 1 次。</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" role="img" aria-labelledby="title">
+<title id="title">训练前 · 11 月 17 日完成 35 次，11 月 24 日的试行目标是 36 次</title>
+<rect x="0" y="0" width="800" height="370" rx="24" fill="#f3f6ef" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="292" y="23" width="482" height="58" rx="22" fill="#113e34" />
+<text x="533" y="61" fill="#ffffff" font-size="25" font-weight="600" text-anchor="middle">今天练胸，卧推先试几次？</text>
+<circle cx="47" cy="131" r="24" fill="#ffbb72" />
+<g transform="translate(47 131)"><path d="M-16 0h32M-11-9v18M11-9v18M-17-4v8M17-4v8" stroke="#113e34" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<rect x="84" y="104" width="690" height="242" rx="20" fill="#ffffff" />
+<text x="111" y="147" fill="#153d33" font-size="28" font-weight="700" text-anchor="start">50 kg 保持不变，第三组试着多做一次</text>
+<text x="110" y="212" fill="#50685d" font-size="22" font-weight="600" text-anchor="start">11/17 实际</text>
+<rect x="262" y="178" width="64" height="46" rx="10" fill="#f3f5f0" />
+<text x="294" y="212" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">10</text>
+<rect x="344" y="178" width="64" height="46" rx="10" fill="#f3f5f0" />
+<text x="376" y="212" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">9</text>
+<rect x="426" y="178" width="64" height="46" rx="10" fill="#e1f1e5" />
+<text x="458" y="212" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">8</text>
+<rect x="508" y="178" width="64" height="46" rx="10" fill="#f3f5f0" />
+<text x="540" y="212" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">8</text>
+<text x="730" y="212" fill="#50685d" font-size="26" font-weight="700" text-anchor="end">35 次</text>
+<text x="110" y="270" fill="#50685d" font-size="22" font-weight="600" text-anchor="start">今天试试</text>
+<rect x="262" y="236" width="64" height="46" rx="10" fill="#f3f5f0" />
+<text x="294" y="270" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">10</text>
+<rect x="344" y="236" width="64" height="46" rx="10" fill="#f3f5f0" />
+<text x="376" y="270" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">9</text>
+<rect x="426" y="236" width="64" height="46" rx="10" fill="#166747" />
+<text x="458" y="270" fill="#ffffff" font-size="28" font-weight="700" text-anchor="middle">9</text>
+<rect x="508" y="236" width="64" height="46" rx="10" fill="#f3f5f0" />
+<text x="540" y="270" fill="#153d33" font-size="28" font-weight="700" text-anchor="middle">8</text>
+<text x="730" y="270" fill="#166747" font-size="26" font-weight="700" text-anchor="end">36 次</text>
+<text x="110" y="319" fill="#50685d" font-size="22" font-weight="500" text-anchor="start">如果第三组到第 8 次已经不稳，就先停在这里。</text>
+</g>
+</svg>

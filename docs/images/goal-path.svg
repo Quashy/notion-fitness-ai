@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="339" viewBox="0 0 800 339" role="img" aria-labelledby="title">
+<title id="title">卧推目标进度，35 次已达成，最近一次 38 次，下一步 39 次待验证。</title>
+<rect x="0" y="0" width="800" height="339" rx="24" fill="#113e34" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="29" y="53" fill="#ffffff" font-size="25" font-weight="700" text-anchor="start">训练目标    /    杠铃卧推</text>
+<text x="767" y="53" fill="#c8e4cc" font-size="22" font-weight="500" text-anchor="end">50 kg · 四组</text>
+<path d="M53 110V293" stroke="#69947d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="53" cy="114" r="16" fill="#e1f1e5" />
+<path d="M46 114l5 5 10-11" stroke="#113e34" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="90" y="122" fill="#ffffff" font-size="22" font-weight="500" text-anchor="start">11/17</text>
+<text x="239" y="124" fill="#ffffff" font-size="30" font-weight="700" text-anchor="start">35 次</text>
+<text x="375" y="122" fill="#ffffff" font-size="23" font-weight="500" text-anchor="start">10、9、8、8</text>
+<text x="752" y="122" fill="#e1f1e5" font-size="22" font-weight="600" text-anchor="end">已完成</text>
+<circle cx="53" cy="199" r="16" fill="#ffbb72" />
+<circle cx="53" cy="199" r="6" fill="#113e34" />
+<text x="90" y="207" fill="#ffffff" font-size="22" font-weight="500" text-anchor="start">11/24</text>
+<text x="239" y="209" fill="#ffffff" font-size="30" font-weight="700" text-anchor="start">38 次</text>
+<text x="375" y="207" fill="#ffffff" font-size="23" font-weight="500" text-anchor="start">10、10、9、9</text>
+<text x="752" y="207" fill="#e1f1e5" font-size="22" font-weight="600" text-anchor="end">最近一次</text>
+<circle cx="53" cy="284" r="16" fill="#113e34" stroke="#ffbb72" stroke-width="3"/>
+
+<text x="90" y="292" fill="#ffffff" font-size="22" font-weight="500" text-anchor="start">下一步</text>
+<text x="239" y="294" fill="#ffffff" font-size="30" font-weight="700" text-anchor="start">39 次</text>
+<text x="375" y="292" fill="#ffffff" font-size="23" font-weight="500" text-anchor="start">10、10、10、9</text>
+<text x="752" y="292" fill="#ffbb72" font-size="22" font-weight="600" text-anchor="end">待验证</text>
+</g>
+</svg>

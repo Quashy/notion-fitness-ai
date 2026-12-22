@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="362" viewBox="0 0 800 362" role="img" aria-labelledby="title">
+<title id="title">训练时记一遍，训练后由助理同步、分析，下一次从 Notion 取回建议</title>
+<rect x="0" y="0" width="800" height="362" rx="24" fill="#f3f6ef" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="20" y="18" width="356" height="139" rx="16" fill="#ffffff" />
+<circle cx="70" cy="63" r="27" fill="#e1f1e5" />
+<g transform="translate(70 63)"><path d="M-10-4h20M-10 4h9M-12-17h24v34h-24z" stroke="#166747" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="111" y="72" fill="#153d33" font-size="27" font-weight="700" text-anchor="start">你和训记</text>
+<text x="348" y="70" fill="#50685d" font-size="18" font-weight="600" text-anchor="end">01</text>
+<text x="45" y="126" fill="#50685d" font-size="23" font-weight="500" text-anchor="start">按实际重量和次数打勾</text>
+<rect x="424" y="18" width="356" height="139" rx="16" fill="#ffffff" />
+<circle cx="474" cy="63" r="27" fill="#e4eef6" />
+<g transform="translate(474 63)"><circle cx="0" cy="0" r="16" fill="none" stroke="#306483" stroke-width="3"/><path d="M0-9V0L8 5" stroke="#306483" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="515" y="72" fill="#153d33" font-size="27" font-weight="700" text-anchor="start">AI 助理</text>
+<text x="752" y="70" fill="#50685d" font-size="18" font-weight="600" text-anchor="end">02</text>
+<text x="449" y="126" fill="#50685d" font-size="23" font-weight="500" text-anchor="start">按约定的时间同步记录</text>
+<rect x="424" y="204" width="356" height="139" rx="16" fill="#ffffff" />
+<circle cx="474" cy="249" r="27" fill="#ffeed2" />
+<g transform="translate(474 249)"><path d="M-15 13h30M-12 5v-6M-2 5v-12M9 5v-20" stroke="#89450e" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="515" y="258" fill="#153d33" font-size="27" font-weight="700" text-anchor="start">Fitness Coach</text>
+<text x="752" y="256" fill="#50685d" font-size="18" font-weight="600" text-anchor="end">03</text>
+<text x="449" y="312" fill="#50685d" font-size="23" font-weight="500" text-anchor="start">对照上次目标，提出建议</text>
+<rect x="20" y="204" width="356" height="139" rx="16" fill="#ffffff" />
+<circle cx="70" cy="249" r="27" fill="#e1f1e5" />
+<g transform="translate(70 249)"><path d="M-14-16H7L14-9V16H-14ZM-7-5H5M-7 2H7M-7 9H2" stroke="#166747" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="111" y="258" fill="#153d33" font-size="27" font-weight="700" text-anchor="start">Notion</text>
+<text x="348" y="256" fill="#50685d" font-size="18" font-weight="600" text-anchor="end">04</text>
+<text x="45" y="312" fill="#50685d" font-size="23" font-weight="500" text-anchor="start">保存表现、建议和趋势</text>
+<path d="M386 88h26l-8-8m8 8-8 8 M602 167v26l-8-8m8 8 8-8 M414 274h-26l8-8m-8 8 8 8 M198 194v-26l-8 8m8-8 8 8" stroke="#166747" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</svg>

@@ -1,14 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" aria-label="这周练得怎么样？ 同样练了 3 天，卧推比上周多了 3 次。">
-<rect width="960" height="326" rx="25" fill="#f1f4ec"/>
-<g font-family="Microsoft YaHei, PingFang SC, sans-serif">
-<text x="37" y="66" font-size="20" fill="#40634d" font-weight="bold">03　/　周报</text>
-<rect x="427" y="26" width="500" height="64" rx="25" fill="#164c3a"/>
-<text x="677" y="66" font-size="23" fill="#fff" text-anchor="middle">这周练得怎么样？</text>
-<circle cx="62" cy="147" r="26" fill="#ffbd72"/>
-<path d="M46 147h32m-27-8v16m22-16v16" stroke="#17392c" stroke-width="4" stroke-linecap="round"/>
-<rect x="105" y="116" width="814" height="180" rx="19" fill="#fff"/>
-<text x="135" y="163" font-size="26" font-weight="bold" fill="#163b2a">同样练了 3 天，卧推比上周多了 3 次。</text>
-<text x="135" y="211" font-size="22" fill="#4b6457">本周 118 分钟　　胸 4 组　肩 3 组　背 6 组　腿 4 组</text>
-<path d="M135 233H887" stroke="#e2e8dd"/>
-<text x="135" y="272" font-size="22" font-weight="bold" fill="#92521d">下周验证　卧推前两组不变，第三组能否做到 10 次？</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="488" viewBox="0 0 800 488" role="img" aria-labelledby="title">
+<title id="title">11 月末周报和月报，分别展示训练场次、时长、各部位正式组</title>
+<rect x="0" y="0" width="800" height="488" rx="24" fill="#f3f6ef" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="26" y="49" fill="#153d33" font-size="26" font-weight="700" text-anchor="start">11 月 30 日   /   周日，也正好是月底</text>
+<rect x="20" y="74" width="374" height="396" rx="19" fill="#ffffff" />
+<rect x="38" y="94" width="86" height="38" rx="19" fill="#e1f1e5" />
+<text x="81" y="121" fill="#166747" font-size="21" font-weight="700" text-anchor="middle">周报</text>
+<text x="370" y="121" fill="#50685d" font-size="21" font-weight="600" text-anchor="end">11/24 – 11/30</text>
+<text x="40" y="185" fill="#153d33" font-size="29" font-weight="700" text-anchor="start">3 场 · 118 分钟</text>
+<text x="40" y="224" fill="#50685d" font-size="21" font-weight="500" text-anchor="start">上周 3 场 · 149 分钟</text>
+<text x="41" y="272" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">胸</text>
+<rect x="82" y="257" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="82" y="257" width="139" height="15" rx="7" fill="#166747" />
+<text x="371" y="272" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">4 组</text>
+<text x="41" y="314" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">背</text>
+<rect x="82" y="299" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="82" y="299" width="208" height="15" rx="7" fill="#166747" />
+<text x="371" y="314" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">6 组</text>
+<text x="41" y="356" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">肩</text>
+<rect x="82" y="341" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="82" y="341" width="104" height="15" rx="7" fill="#166747" />
+<text x="371" y="356" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">3 组</text>
+<text x="41" y="398" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">腿</text>
+<rect x="82" y="383" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="82" y="383" width="139" height="15" rx="7" fill="#166747" />
+<text x="371" y="398" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">4 组</text>
+<text x="42" y="447" fill="#166747" font-size="22" font-weight="700" text-anchor="start">本周共 17 个正式组</text>
+<rect x="406" y="74" width="374" height="396" rx="19" fill="#ffffff" />
+<rect x="424" y="94" width="86" height="38" rx="19" fill="#ffeed2" />
+<text x="467" y="121" fill="#89450e" font-size="21" font-weight="700" text-anchor="middle">月报</text>
+<text x="756" y="121" fill="#50685d" font-size="21" font-weight="600" text-anchor="end">11/01 – 11/30</text>
+<text x="426" y="185" fill="#153d33" font-size="29" font-weight="700" text-anchor="start">12 场 · 547 分钟</text>
+<text x="426" y="224" fill="#50685d" font-size="21" font-weight="500" text-anchor="start">上月 11 场 · 516 分钟</text>
+<text x="427" y="272" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">胸</text>
+<rect x="468" y="257" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="468" y="257" width="123" height="15" rx="7" fill="#89450e" />
+<text x="757" y="272" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">16 组</text>
+<text x="427" y="314" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">背</text>
+<rect x="468" y="299" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="468" y="299" width="208" height="15" rx="7" fill="#89450e" />
+<text x="757" y="314" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">27 组</text>
+<text x="427" y="356" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">肩</text>
+<rect x="468" y="341" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="468" y="341" width="92" height="15" rx="7" fill="#89450e" />
+<text x="757" y="356" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">12 组</text>
+<text x="427" y="398" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">腿</text>
+<rect x="468" y="383" width="208" height="15" rx="7" fill="#f3f6ef" />
+<rect x="468" y="383" width="123" height="15" rx="7" fill="#89450e" />
+<text x="757" y="398" fill="#153d33" font-size="21" font-weight="600" text-anchor="end">16 组</text>
+<text x="428" y="447" fill="#89450e" font-size="22" font-weight="700" text-anchor="start">本月共 71 个正式组</text>
+</g>
+</svg>

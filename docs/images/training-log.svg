@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="572" viewBox="0 0 800 572" role="img" aria-labelledby="title">
+<title id="title">训练记录示意 · 卧推四组 10、10、9、9，末组 RPE 8，侧平举三组</title>
+<rect x="0" y="0" width="800" height="572" rx="24" fill="#f3f6ef" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="28" y="26" width="382" height="520" rx="36" fill="#113e34" />
+<rect x="37" y="35" width="364" height="502" rx="29" fill="#ffffff" />
+<rect x="171" y="47" width="96" height="13" rx="9" fill="#113e34" />
+<text x="61" y="101" fill="#153d33" font-size="26" font-weight="700" text-anchor="start">胸与肩</text>
+<text x="377" y="100" fill="#166747" font-size="20" font-weight="600" text-anchor="end">48 分钟</text>
+<path d="M60 120H378" stroke="#d7e3d9" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="61" y="158" fill="#153d33" font-size="23" font-weight="700" text-anchor="start">杠铃卧推</text>
+<text x="377" y="158" fill="#50685d" font-size="20" font-weight="600" text-anchor="end">4 组</text>
+<text x="78" y="200" fill="#50685d" font-size="18" font-weight="600" text-anchor="middle">组</text>
+<text x="151" y="200" fill="#50685d" font-size="18" font-weight="600" text-anchor="middle">kg</text>
+<text x="224" y="200" fill="#50685d" font-size="18" font-weight="600" text-anchor="middle">次数</text>
+<text x="297" y="200" fill="#50685d" font-size="18" font-weight="600" text-anchor="middle">RPE</text>
+<rect x="52" y="211" width="332" height="44" rx="8" fill="#f4f6f2" />
+<text x="78" y="241" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">1</text>
+<text x="151" y="241" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">50</text>
+<text x="224" y="241" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">10</text>
+<text x="297" y="241" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">–</text>
+<circle cx="357" cy="233" r="12" fill="#166747" />
+<path d="M350 233l5 5 10-11" stroke="#ffffff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="52" y="265" width="332" height="44" rx="8" fill="#f4f6f2" />
+<text x="78" y="295" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">2</text>
+<text x="151" y="295" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">50</text>
+<text x="224" y="295" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">10</text>
+<text x="297" y="295" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">–</text>
+<circle cx="357" cy="287" r="12" fill="#166747" />
+<path d="M350 287l5 5 10-11" stroke="#ffffff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="52" y="319" width="332" height="44" rx="8" fill="#e1f1e5" />
+<text x="78" y="349" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">3</text>
+<text x="151" y="349" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">50</text>
+<text x="224" y="349" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">9</text>
+<text x="297" y="349" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">–</text>
+<circle cx="357" cy="341" r="12" fill="#166747" />
+<path d="M350 341l5 5 10-11" stroke="#ffffff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="52" y="373" width="332" height="44" rx="8" fill="#f4f6f2" />
+<text x="78" y="403" fill="#153d33" font-size="21" font-weight="500" text-anchor="middle">4</text>
+<text x="151" y="403" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">50</text>
+<text x="224" y="403" fill="#153d33" font-size="21" font-weight="700" text-anchor="middle">9</text>
+<text x="297" y="403" fill="#89450e" font-size="21" font-weight="700" text-anchor="middle">8</text>
+<circle cx="357" cy="395" r="12" fill="#166747" />
+<path d="M350 395l5 5 10-11" stroke="#ffffff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="61" y="456" fill="#153d33" font-size="22" font-weight="700" text-anchor="start">侧平举</text>
+<text x="377" y="456" fill="#50685d" font-size="20" font-weight="500" text-anchor="end">5 kg × 13、13、12</text>
+<rect x="57" y="476" width="323" height="43" rx="13" fill="#166747" />
+<text x="218" y="505" fill="#ffffff" font-size="21" font-weight="600" text-anchor="middle">已结束训练</text>
+<text x="449" y="94" fill="#50685d" font-size="21" font-weight="600" text-anchor="start">11 月 24 日</text>
+<text x="449" y="149" fill="#153d33" font-size="33" font-weight="700" text-anchor="start">按实际完成的记</text>
+<text x="449" y="195" fill="#50685d" font-size="21" font-weight="500" text-anchor="start">训练记录示意</text>
+<path d="M427 342h28v-54h24" stroke="#166747" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="427" cy="342" r="4" fill="#166747" />
+<text x="492" y="265" fill="#153d33" font-size="25" font-weight="700" text-anchor="start">第三组做到 9 次</text>
+<text x="492" y="301" fill="#50685d" font-size="22" font-weight="500" text-anchor="start">达到了出门前的小目标。</text>
+<rect x="448" y="371" width="312" height="139" rx="17" fill="#ffeed2" />
+<text x="468" y="413" fill="#89450e" font-size="25" font-weight="700" text-anchor="start">末组 RPE 8</text>
+<text x="468" y="451" fill="#89450e" font-size="22" font-weight="500" text-anchor="start">只填这一组也可以。</text>
+<text x="468" y="484" fill="#89450e" font-size="22" font-weight="500" text-anchor="start">没填的三组留空。</text>
+</g>
+</svg>

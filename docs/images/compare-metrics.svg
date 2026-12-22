@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-labelledby="title">
+<title id="title">卧推四次重量都为 50 kg，总次数 29、32、35、38，容量 1450、1600、1750、1900 kg·次。</title>
+<rect x="0" y="0" width="800" height="560" rx="24" fill="#f3f6ef" />
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="29" y="46" fill="#153d33" font-size="25" font-weight="700" text-anchor="start">11 月   /   杠铃卧推 · 每次四个正式组</text>
+<text x="281" y="95" fill="#50685d" font-size="21" font-weight="600" text-anchor="middle">11/03</text>
+<text x="431" y="95" fill="#50685d" font-size="21" font-weight="600" text-anchor="middle">11/10</text>
+<text x="581" y="95" fill="#50685d" font-size="21" font-weight="600" text-anchor="middle">11/17</text>
+<text x="731" y="95" fill="#50685d" font-size="21" font-weight="600" text-anchor="middle">11/24</text>
+<rect x="18" y="112" width="764" height="134" rx="14" fill="#ffffff" />
+<text x="36" y="171" fill="#153d33" font-size="25" font-weight="700" text-anchor="start">最高重量</text>
+<text x="36" y="207" fill="#50685d" font-size="22" font-weight="500" text-anchor="start">kg</text>
+<path d="M202 130v98" stroke="#d7e3d9" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M281 190.0 L431 190.0 L581 190.0 L731 190.0" stroke="#50685d" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="281" cy="190" r="7" fill="#50685d" />
+<text x="281" y="172" fill="#50685d" font-size="24" font-weight="700" text-anchor="middle">50</text>
+<circle cx="431" cy="190" r="7" fill="#50685d" />
+<text x="431" y="172" fill="#50685d" font-size="24" font-weight="700" text-anchor="middle">50</text>
+<circle cx="581" cy="190" r="7" fill="#50685d" />
+<text x="581" y="172" fill="#50685d" font-size="24" font-weight="700" text-anchor="middle">50</text>
+<circle cx="731" cy="190" r="7" fill="#50685d" />
+<text x="731" y="172" fill="#50685d" font-size="24" font-weight="700" text-anchor="middle">50</text>
+<rect x="18" y="258" width="764" height="134" rx="14" fill="#ffffff" />
+<text x="36" y="317" fill="#153d33" font-size="25" font-weight="700" text-anchor="start">总次数</text>
+<text x="36" y="353" fill="#50685d" font-size="22" font-weight="500" text-anchor="start">次</text>
+<path d="M202 276v98" stroke="#d7e3d9" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M281 367.0 L431 347.7 L581 328.3 L731 309.0" stroke="#166747" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="281" cy="367" r="7" fill="#166747" />
+<text x="281" y="349" fill="#166747" font-size="24" font-weight="700" text-anchor="middle">29</text>
+<circle cx="431" cy="347.7" r="7" fill="#166747" />
+<text x="431" y="329.7" fill="#166747" font-size="24" font-weight="700" text-anchor="middle">32</text>
+<circle cx="581" cy="328.3" r="7" fill="#166747" />
+<text x="581" y="310.3" fill="#166747" font-size="24" font-weight="700" text-anchor="middle">35</text>
+<circle cx="731" cy="309" r="7" fill="#166747" />
+<text x="731" y="291" fill="#166747" font-size="24" font-weight="700" text-anchor="middle">38</text>
+<rect x="18" y="404" width="764" height="134" rx="14" fill="#ffffff" />
+<text x="36" y="463" fill="#153d33" font-size="25" font-weight="700" text-anchor="start">容量</text>
+<text x="36" y="499" fill="#50685d" font-size="22" font-weight="500" text-anchor="start">kg·次</text>
+<path d="M202 422v98" stroke="#d7e3d9" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M281 513.0 L431 493.7 L581 474.3 L731 455.0" stroke="#89450e" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="281" cy="513" r="7" fill="#89450e" />
+<text x="281" y="495" fill="#89450e" font-size="24" font-weight="700" text-anchor="middle">1450</text>
+<circle cx="431" cy="493.7" r="7" fill="#89450e" />
+<text x="431" y="475.7" fill="#89450e" font-size="24" font-weight="700" text-anchor="middle">1600</text>
+<circle cx="581" cy="474.3" r="7" fill="#89450e" />
+<text x="581" y="456.3" fill="#89450e" font-size="24" font-weight="700" text-anchor="middle">1750</text>
+<circle cx="731" cy="455" r="7" fill="#89450e" />
+<text x="731" y="437" fill="#89450e" font-size="24" font-weight="700" text-anchor="middle">1900</text>
+</g>
+</svg>
